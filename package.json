@@ -1,0 +1,43 @@
+{
+  "name": "opencode-token-stats",
+  "version": "0.1.0",
+  "description": "OpenCode plugin for querying token usage statistics from the local database",
+  "type": "module",
+  "main": "dist/index.js",
+  "exports": {
+    ".": {
+      "import": "./dist/index.js",
+      "types": "./dist/index.d.ts"
+    }
+  },
+  "files": [
+    "dist",
+    "package.json"
+  ],
+  "scripts": {
+    "build": "tsc",
+    "prepublishOnly": "npm run build"
+  },
+  "dependencies": {
+    "@opencode-ai/plugin": "1.15.11"
+  },
+  "devDependencies": {
+    "bun-types": "1.3.14",
+    "typescript": "6.0.3"
+  },
+  "keywords": [
+    "opencode",
+    "plugin",
+    "token",
+    "usage",
+    "statistics"
+  ],
+  "license": "MIT",
+  "repository": {
+    "type": "git",
+    "url": ""
+  },
+  "publishConfig": {
+    "access": "public"
+  }
+}
